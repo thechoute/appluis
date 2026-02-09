@@ -1,0 +1,18 @@
+
+{
+  "name": "Facturador TINTAS L.V",
+  "short_name": "TINTAS L.V",
+  "description": "Generador de facturas profesional para TINTAS L.V",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00B0F0",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1048/1048953.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
